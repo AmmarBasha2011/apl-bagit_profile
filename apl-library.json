@@ -1,0 +1,20 @@
+{
+  "name": "bagit_profile",
+  "package": "bagit-profile",
+  "version": "1.0.0",
+  "title": "مكتبة bagit_profile — مكتبة bagit_profile للغة APL للغة APL",
+  "description": "مكتبة bagit_profile للغة APL. كلمات عربية للغة APL تلف حزمة bagit_profile.",
+  "entry": "bagit_profile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bagit-profile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bagit_profile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bagit_profile"
+}
