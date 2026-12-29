@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة bagit_profile للغة APL
 
 مكتبة bagit_profile للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bagit_profile`.
